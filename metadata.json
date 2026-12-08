@@ -1,0 +1,10 @@
+{
+  "name": "SoundBridge",
+  "description": "Bluetooth speaker audio output router, local music player, 5-band equalizer, and Android Bluetooth integration guide.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
